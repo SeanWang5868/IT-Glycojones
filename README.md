@@ -94,7 +94,7 @@ echo "Job completed at: $(date)"
 
 `--cpus-per-task=4` requests four CPU cores. Change this value to match the program and set any program-specific thread option to the same number. `--mem=1G` is the total memory requested by the job, not the memory per CPU.
 
-### Submit a job
+#### Submit a job
 
 ```bash
 sbatch threaded.job
@@ -102,7 +102,7 @@ sbatch threaded.job
 
 Slurm prints a job ID after submission. The job output is written to the log file specified by `#SBATCH --output`.
 
-### Check job status
+#### Check job status
 
 Show all visible jobs:
 
@@ -110,13 +110,7 @@ Show all visible jobs:
 squeue
 ```
 
-Show only your jobs:
-
-```bash
-squeue -u "$USER"
-```
-
-### Cancel a job
+#### Cancel a job
 
 Find the job ID with `squeue`, then run:
 
