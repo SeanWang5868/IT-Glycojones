@@ -1,15 +1,16 @@
 # Glycojones Group Computing Resources (York)
 
-Glycojones Group has access to some local Linux compute machines: **Edith**, **Ultron**, and **Jarvis**. The lab machine **Bmo** can also be used when available. University HPC is available through **[Viking](https://vikingdocs.york.ac.uk/)**. Contact your PI if you need access to Viking.
+Glycojones Group has access to some local Linux compute machines: **Jarvis**, **Ultron**, and **Edith**. **Genos** and **Bmo** are shared laboratory machines, and can also be used when available. University HPC is available through **[Viking](https://vikingdocs.york.ac.uk/)**. Contact your PI if you need access to Viking.
 
 ## Choosing a machine
 
 | Machine | CPU | Memory | GPU | Connection | Recommended use |
 |---|---|---|---|---|---|
-| **Edith** | Intel Core i9-9900K, 8 cores | 32 GiB | RTX 2060, 8 GB | `ssh edith.its.york.ac.uk`  | code/GPU testing |
-| **Ultron** | 2 × Intel Xeon Gold 6526Y, 32 cores | 128 GiB | 2 × A30, 24 GB each | `ssh ysbltest.york.ac.uk`|  GPU jobs, medium-sized parallel CPU jobs |
 | **Jarvis** | AMD Ryzen Threadripper PRO 3995WX, 64 cores | 256 GiB | RTX 3090, 24 GB | `ssh jarvis.its.york.ac.uk` | CPU-parallel workloads, batch processing |
-| **Bmo** | Intel Core i9-11900, 8 cores | 32 GiB | RTX 3090, 24 GB | `ssh bmo.its.york.ac.uk`|  single-GPU computation |
+| **Ultron** | 2 × Intel Xeon Gold 6526Y, 32 cores | 128 GiB | 2 × A30, 24 GB each | `ssh ysbltest.york.ac.uk` | GPU jobs, medium-sized parallel CPU jobs |
+| **Edith** | Intel Core i9-9900K, 8 cores | 32 GiB | RTX 2060, 8 GB | `ssh edith.its.york.ac.uk` | code/GPU testing |
+| **Genos (shared lab)** | Intel Core i9-12900K, 16 cores / 24 threads | 64 GiB  | RTX 4090, 24 GB | `ssh Genos.its.york.ac.uk` | demanding single-GPU jobs, GPU model inference, preprocessing with local NVMe storage |
+| **Bmo (shared lab)** | Intel Core i9-11900, 8 cores | 32 GiB | RTX 3090, 24 GB | `ssh bmo.its.york.ac.uk` | single-GPU computation when available |
 
 Connections may require the University of York network or VPN. For workloads that exceed the local machines, use **Viking**.
 
