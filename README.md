@@ -23,7 +23,7 @@ Local mirrors of the PDB databases, updated every Monday:
 | PDB mmCIF | `/vault/pdb_mirror/ (Jarvis only)` |
 | PDB REDO | `/vault/pdb-redo/ (Jarvis only)` |
 | PDB mmCIF | `/y/groups/agirre_group/database/pdb` |
-| PDB REDO | `/y/groups/agirre_group/database/pdb-redo` |
+| PDB REDO | `/y/groups/agirre_group/database/pdb_redo` |
 
 ### Home directories and backups
 
